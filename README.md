@@ -1,4 +1,4 @@
-# Renascer: versões de teste
+# Que cidade Lixo!: versões de teste
 
 Aqui ficam só os arquivos para instalar o jogo no celular Android.
 
